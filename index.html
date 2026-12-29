@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f5fb">
+<meta name="description" content="Check and decode Indian company CINs and LLP identification numbers in your browser.">
+<title>CivicID — Corporate ID Checker</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+<script defer src="checker.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar"><div class="nav wrap">
+<a class="brand" href="#top" aria-label="CivicID home"><img src="mark.svg" alt="" width="38" height="38"><span>Civic<span class="brand-accent">ID</span></span></a>
+<span class="nav-divider"></span><span class="nav-label">Registry tools</span>
+<nav aria-label="Main navigation"><a class="nav-active" href="#checker">Checker</a><button class="nav-guide" id="guide-open" type="button">Format guide <span aria-hidden="true">↗</span></button></nav>
+</div></header>
+<main class="wrap" id="top">
+<section class="hero" aria-labelledby="hero-title">
+<div class="hero-copy"><div class="eyebrow"><span class="eyebrow-dot"></span> INDIA · REGISTRY UTILITIES</div>
+<h1 id="hero-title">Corporate ID checker<span class="title-dot">.</span></h1>
+<p>Decode Indian CINs and LLPINs in seconds. Check the format, understand the details, and spot errors in one place.</p></div>
+<div class="hero-art" aria-hidden="true">
+<svg viewBox="0 0 300 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="paper" x1="70" y1="15" x2="205" y2="165" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#e5dfff"/></linearGradient><linearGradient id="badge" x1="192" y1="99" x2="242" y2="150" gradientUnits="userSpaceOnUse"><stop stop-color="#8d6cf7"/><stop offset="1" stop-color="#5532c8"/></linearGradient></defs>
+<circle cx="155" cy="88" r="72" stroke="#c6b8f3" stroke-dasharray="3 5"/><circle cx="155" cy="88" r="56" stroke="#d1c6f5"/>
+<path d="M60 45l108-28 32 119-108 28z" fill="#b8a8ee" stroke="#a591e8" stroke-width="1.5"/>
+<g transform="rotate(8 153 87)"><rect x="98" y="17" width="111" height="140" rx="10" fill="url(#paper)" stroke="#a995ea" stroke-width="1.5"/><rect x="114" y="34" width="28" height="26" rx="5" fill="#d8ccff"/><path d="M121 53V41h13v12m-10-8h2m3 0h2m-7 4h2m3 0h2" stroke="#6543cf" stroke-width="2" stroke-linecap="round"/><path d="M151 41h39m-39 9h26M115 75h76m-76 11h63m-63 11h71m-71 11h43" stroke="#b6a6e9" stroke-width="3" stroke-linecap="round"/><rect x="114" y="121" width="42" height="15" rx="4" fill="#e0d8fb"/></g>
+<circle cx="215" cy="125" r="25" fill="url(#badge)" stroke="#f2edff" stroke-width="4"/><path d="m205 125 7 7 13-15" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M43 82v12m-6-6h12M248 45v10m-5-5h10" stroke="#a690e9" stroke-width="2" stroke-linecap="round"/><circle cx="65" cy="124" r="3" fill="#a690e9"/>
+</svg></div></section>
+<section class="workspace" id="checker" aria-label="Identifier checker">
+<div class="panel input-panel">
+<div class="panel-heading"><div><div class="section-kicker">01 / INPUT</div><h2>Check identifiers</h2></div><span class="icon-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M8 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6H8Z"/><path d="M14 3v6h6M8 13h8m-8 4h6"/></svg></span></div>
+<p class="subtext">Paste one CIN or LLPIN per line. Lowercase letters are accepted.</p>
+<label class="sr-only" for="identifiers">CINs and LLPINs, one per line</label>
+<div class="editor"><div class="line-numbers" id="line-numbers" aria-hidden="true">1<br>2<br>3</div><textarea id="identifiers" spellcheck="false" autocapitalize="characters" placeholder="e.g. U74900DL2015PTC282029&#10;AAA-1234">U74900DL2015PTC282029
+L17110MH1973PLC019786
+AAA-1234</textarea></div>
+<div class="input-footer"><span id="line-count">3 identifiers</span><button type="button" class="text-button" id="sample">Load examples</button><button type="button" class="text-button muted" id="clear">Clear</button></div>
+<div class="action-row"><button class="primary" id="check" type="button"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg> Check identifiers</button><span class="shortcut">Ctrl / ⌘ + Enter</span></div>
+</div>
+<aside class="panel guide-panel"><div class="section-kicker">QUICK REFERENCE</div><h2>Know your IDs</h2>
+<div class="reference"><span class="ref-tag">CIN</span><div><strong>Company</strong><p>21 characters · e.g. <code>U74900DL…</code></p></div></div>
+<div class="reference"><span class="ref-tag lilac">LLP</span><div><strong>Limited liability partnership</strong><p>3 letters + 4 digits · <code>AAA-1234</code></p></div></div>
+<button class="guide-link" type="button" id="guide-open-2">Explore format guide <span aria-hidden="true">→</span></button></aside>
+</section>
+<section class="results-section" aria-labelledby="results-title">
+<div class="results-heading"><div><div class="section-kicker">02 / OUTPUT</div><h2 id="results-title">Check results</h2></div><button class="outline" id="export" type="button"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Export CSV</button></div>
+<div id="summary" class="summary" aria-live="polite"></div>
+<div class="results-panel panel"><div class="table-top"><div class="tabs" role="group" aria-label="Filter results"><button type="button" data-filter="all" class="selected" aria-pressed="true">All</button><button type="button" data-filter="valid" aria-pressed="false">Valid format</button><button type="button" data-filter="invalid" aria-pressed="false">Invalid</button></div><span class="table-hint">Select a row for details</span></div><div id="results"></div></div>
+<p class="disclaimer"><span aria-hidden="true">ⓘ</span> Format checks run in your browser. A valid format does not confirm registration with the MCA.</p>
+</section></main>
+<footer class="wrap footer">CivicID <span>·</span> Corporate registry utilities</footer>
+<dialog id="guide-dialog"><div class="dialog-head"><div><div class="section-kicker">REFERENCE</div><h2>Identifier format guide</h2></div><button id="guide-close" class="outline" type="button" aria-label="Close guide">✕</button></div>
+<p>A CIN has 21 characters in six parts. For example, <code>U74900DL2015PTC282029</code>.</p>
+<div class="guide-parts"><div><code>U</code><span>Listing status · L listed, U unlisted</span></div><div><code>74900</code><span>5-digit industry code</span></div><div><code>DL</code><span>State or territory code</span></div><div><code>2015</code><span>Year of incorporation</span></div><div><code>PTC</code><span>Company type</span></div><div><code>282029</code><span>ROC registration number</span></div></div>
+<p>An LLPIN uses three letters and four digits, such as <code>AAA-1234</code>. It does not encode the state, year or listing status.</p>
+<p class="subtext">This tool checks structure and recognized codes locally. Use the <a href="https://www.mca.gov.in/content/mca/global/en/mca/master-data/MDS.html" target="_blank" rel="noopener noreferrer">MCA master data service</a> to verify an entity’s registration.</p>
+<p class="subtext">Format references · <a href="https://www.mospi.gov.in/sites/default/files/publication_reports/ASI/ASI_Manual_2022-23.pdf#page=24" target="_blank" rel="noopener noreferrer">MoSPI ASI manual</a> · <a href="https://learn.cspratik.com/docs/other-resources/state-codes-cin-format/" target="_blank" rel="noopener noreferrer">CIN format guide</a></p>
+</dialog></body></html>
