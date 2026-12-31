@@ -34,7 +34,9 @@ Double-click `index.html`, or from this folder run:
 
     python -m http.server 8000
 
-After starting the local server, open `http://localhost:8000` in your browser. To run the tests with a recent Node.js version:
+To use the hosted site, [open CivicID live](https://xkoku92-del.github.io/civicid-checker/).
+
+To run the tests with a recent Node.js version:
 
     node --test checker.test.cjs
 
