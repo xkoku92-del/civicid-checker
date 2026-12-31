@@ -1,5 +1,7 @@
 # CivicID
 
+**[Open the live CivicID website](https://xkoku92-del.github.io/civicid-checker/)**
+
 A responsive, browser-only Indian CIN and LLPIN format checker. Open `index.html` directly or serve this directory with any static web host. No installation or account is needed to run the checker.
 
 ## Features
@@ -32,7 +34,7 @@ Double-click `index.html`, or from this folder run:
 
     python -m http.server 8000
 
-Open http://localhost:8000 in your browser. To run the tests with a recent Node.js version:
+After starting the local server, open `http://localhost:8000` in your browser. To run the tests with a recent Node.js version:
 
     node --test checker.test.cjs
 
