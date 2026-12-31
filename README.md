@@ -56,3 +56,18 @@ The same files can be hosted on any static host. No build step is required.
 
 The hiring brief also asks for a public repository, a live link, original AI chat exports in an `ai-chats` folder, and a short video explaining the project in your own words. Export the actual conversation using your chat tool's export feature. Record the video yourself and share the links as requested by the hiring team.
 
+## AI chat prompts
+
+The following user prompts were transcribed from the available CivicID chat screenshots. The [chat transcript](ai%20chats/civicid_chat_transcript_from_pdf.md) includes the visible assistant replies.
+
+1. Hey chatty from tis photos i want to build a CIN check web page so pls help me to build a web page look have nice and professional
+2. I want one video also
+3. when oi open this in mobile this shows this error foix this
+4. upload it in the github by yourself
+5. now check
+6. i signed in chrome see
+7. done see
+8. i mean not the video the project the web that you madew ok
+9. give me link of the github to open my web
+10. Dai one live page also want
+
